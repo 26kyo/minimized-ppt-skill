@@ -83,5 +83,5 @@
 
 - **作用域边界**：本仓库为**独立净室 MIT 开源实现**，专注 PPT 版式设计、字号与留白约束及自动化审计门禁，**不包含科研数据绘图模块**。
 - **推荐配合 [`26kyo/office-skill`](https://github.com/26kyo/office-skill)（可选）**：生成 `.pptx` 后可直接使用 `office_read.py --render` 完成省 Token 检视与 PNG 渲染门禁；不安装时亦可直接调用本机 `LibreOffice` + `pdftoppm` 完成视觉验收。
-- **科研矢量配图（可选上游）**：如需按与 PPT 一致的色板自绘定量科研图件，可搭配任意科研绘图工作流（作者个人实践另搭配了参考 `nature-figure` 与 [`ChenLiu-1996/figures4papers`](https://github.com/ChenLiu-1996/figures4papers) 设计理念的独立绘图 Skill；本仓库**不包含**上述绘图工具的任何代码、模板或第三方素材）。
+- **推荐配合 [`26kyo/plotting-skill`](https://github.com/26kyo/plotting-skill)（可选）**：如需按与 PPT 一致的色板自绘定量科研图件或扁平矢量架构图，可搭配该独立开源科研绘图 Skill（Apache-2.0；本仓库为独立 MIT 实现，**不包含**科研绘图代码、模板或第三方素材）。
 - **开源依赖**：`python-pptx` (MIT)、`Pillow` (HPND)，以及可选外部渲染工具 `LibreOffice` (MPL-2.0) 与 `Poppler` (GPL)。

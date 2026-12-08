@@ -52,7 +52,7 @@ If `<SKILLS_DIR>/minimized-ppt` already exists, confirm with the user before ove
 2. **Optional visual render gate dependencies**:
    - Check whether `soffice` (LibreOffice) and `pdftoppm` (Poppler) are installed for PNG visual inspection.
    - Optionally pair with [`26kyo/office-skill`](https://github.com/26kyo/office-skill) for one-command `office_read.py --render` previews and token-compact `.pptx` inspection.
-   - If the user also generates custom publication charts to embed in slides, pair with their preferred scientific plotting workflow (not bundled in this repository).
+   - If the user also generates custom publication charts or vector diagrams to embed in slides, optionally pair with [`26kyo/plotting-skill`](https://github.com/26kyo/plotting-skill) (not bundled in this repository).
 
 ## Step 5: Report Completion
 

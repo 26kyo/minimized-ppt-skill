@@ -63,7 +63,7 @@ description: >-
 - **Aspect Ratio**: Lock native aspect ratio on every image (`add_picture_fit`); never stretch or squish multi-panel plots.
 - **Clean Content Canvas**: Keep data-slide backgrounds solid (`#FFFFFF` or uniform `#14110E`); never place textured parchment/landscape watermarks behind scientific figures.
 - **Source Consistency**: Redraw workflows as clean native vectors; never mix dark-mode terminal screenshots, browser hover tooltips, or cartoon AI infographics with grayscale journal figures.
-- **Scope Boundary**: This skill handles slide layout, typography, theme tokens, and audit gating only — it contains **no** scientific data plotting module. When plots need redrawing into matching palettes, delegate plotting to your preferred plotting skill/script first.
+- **Scope Boundary**: This skill handles slide layout, typography, theme tokens, and audit gating only — it contains **no** scientific data plotting module. When plots or vector architecture diagrams need redrawing into matching palettes, delegate plotting to [`26kyo/plotting-skill`](https://github.com/26kyo/plotting-skill) (or your preferred plotting script) first.
 - **Figure Hygiene**: Crop out embedded micro-KPI strips when elevating metrics to right-hand giant callouts; crop/re-plot illegible micro-font legends; ensure zero title-figure overlap, zero truncated headers, and zero stray placeholder characters.
 
 ## 5. Build & Verification Workflow
